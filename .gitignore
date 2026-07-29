@@ -1,0 +1,63 @@
+# -------------------------------------------------------------------------
+# FVM (Flutter Version Management)
+# -------------------------------------------------------------------------
+.fvm/
+# Nota: Si deseas que tu equipo use la misma versión exacta de Flutter,
+# puedes permitir subir el archivo de configuración quitando el ignore de abajo:
+# !.fvm/fvm_config.json
+
+# -------------------------------------------------------------------------
+# Dart & Flutter Internals
+# -------------------------------------------------------------------------
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# -------------------------------------------------------------------------
+# Web, Windows, Mac & Linux desktop builds
+# -------------------------------------------------------------------------
+build_focused_compiled/
+ephemeral/
+Generated.xcconfig
+Flutter.framework
+flutter_export_environment.sh
+cmake-build-debug/
+cmake-build-release/
+
+# -------------------------------------------------------------------------
+# Android Studio / IntelliJ
+# -------------------------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.modules
+
+# -------------------------------------------------------------------------
+# Visual Studio Code
+# -------------------------------------------------------------------------
+.vscode/
+
+# -------------------------------------------------------------------------
+# OS-generated files (Crucial para tu entorno macOS)
+# -------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# -------------------------------------------------------------------------
+# Archivos de Datos Locales / Bases de datos de prueba
+# -------------------------------------------------------------------------
+*.db
+*.sqlite
+
+# -------------------------------------------------------------------------
+# Seguridad (Claves y Variables de Entorno)
+# -------------------------------------------------------------------------
+.env
+*.keystore
+*.jks
